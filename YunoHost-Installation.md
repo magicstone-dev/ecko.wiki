@@ -1,0 +1,1 @@
+Repo: https://github.com/YunoHost-Apps/ecko_ynh
