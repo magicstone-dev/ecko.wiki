@@ -1,1 +1,1 @@
-Welcome to the mastodon wiki!
+Welcome to the Ecko wiki!
