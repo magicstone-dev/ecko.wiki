@@ -38,6 +38,7 @@ Of course there is no need for us to export all the external media before migrat
 RAILS_ENV=production ./bin/tootctl media remove
 ```
 Once it's done you can copy your `./public/system` directory, which contains all the media (now only local files uploaded directly to your instance) to some secure location; it seems logical to use the same place you put the environment config before. I personally suggest using `rsync -avz --progress --partial` for this.  
+
 Remove old instance
 ==
 Install Ecko
