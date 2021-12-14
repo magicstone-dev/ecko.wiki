@@ -6,5 +6,5 @@ Please **edit boldly** and let us know in our [matrix channel](https://matrix.to
 
 🛠️ Help build the future by setting up [your very-own dev environment](../Developer-Setup)
 
-🤠 Lead your community to the frontier and [upgrade to Ecko](../Migrating-from-Mastodon-or-Glitch)
+🤠 Lead your existing Mastodon community to the frontier and [migrate to Ecko](../Migrating-from-Mastodon-or-Glitch)
 
