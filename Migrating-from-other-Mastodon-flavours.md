@@ -26,14 +26,14 @@ Once you secure app backup - in case of migration failure - you can proceed expo
 - database contents
 - site media 
   
-To get them, first go to you app location (on YunoHost it should be placed in 
-```
-/var/www/glitchsoc/live/
-```
+To get them, first go to your app location (on YunoHost it should be placed in `/var/www/glitchsoc/live/`)
+ 
 (if you don't use Glitch, replace `glitchsoc` with `mastodon`).  
-Once you are there, copy the `.env.production` file somewhere safe - it contains lots of static configuration options, as well as your LDAP config.  
+Once you are there, copy the `.env.production` file somewhere safe - it contains lots of static configuration options, as well as your LDAP config.
+
 Next we'll export the media files, but first we should clean them up. Because Mastodon (and other Fediverse nodes) by default copies all the federated content locally, your media storage will probably grow fast and grow big.  
-Of course there is no need for us to export all the external media before migration, so we will save some time (and disk space) by trimming it beforehand. From your app directory execute command 
+
+Of course there is no need for us to export all the external media before migration, so we will save some time (and disk space) by trimming it beforehand. From your app directory execute the command 
 ```
 RAILS_ENV=production ./bin/tootctl media remove
 ```
