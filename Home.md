@@ -1,4 +1,4 @@
-Welcome to the Ecko wiki! We're glad you're here.
+Welcome to the Ecko wiki! We're glad you're here. 😻
 
 Please **edit boldly** and let us know in our [matrix channel](https://matrix.to/#/#magicstone:matrix.org) if you have any questions!
 
