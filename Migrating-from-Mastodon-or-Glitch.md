@@ -41,7 +41,10 @@ RAILS_ENV=production ./bin/tootctl media remove
 Once this is done you can copy your `./public/system` directory, which contains all the media (now only local files uploaded directly to your instance) to some secure location; it seems logical to use the same location that you put the environment config before. `rsync -avz --progress --partial` works well for this purpose.  
 
 Last thing to do is to make a full backup of your postgresql database. You can do it running 
-
+```shell
+pg_dump mastodon_production -U postgres -f <your_backup_location/filename.psql>
+```
+Now that we have a complete backup, we're ready to
 Remove old instance
 ==
 Install Ecko
