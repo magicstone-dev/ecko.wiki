@@ -27,7 +27,8 @@ Once you secure app backup - in case of migration failure - you can proceed expo
 - database contents
 - site media 
   
-To get them, first go to your app location (`cd /var/www/mastodon/live/` on YunoHost). If you use Glitch, replace `mastodon` with `glitchsoc`.
+**Be advised: Almost all the commands below require you to have `sudo` access!**
+To get them, first you have to go to your app location (`cd /var/www/mastodon/live/` on YunoHost). If you use Glitch, replace `mastodon` with `glitchsoc`.
   
 Once you are there, copy the `.env.production` file somewhere safe - it contains lots of static configuration options, as well as your LDAP config.
 
@@ -38,6 +39,8 @@ Of course there is no need for us to export all the external media before migrat
 RAILS_ENV=production ./bin/tootctl media remove
 ```
 Once this is done you can copy your `./public/system` directory, which contains all the media (now only local files uploaded directly to your instance) to some secure location; it seems logical to use the same location that you put the environment config before. `rsync -avz --progress --partial` works well for this purpose.  
+
+Last thing to do is to make a full backup of your postgresql database. You can do it running 
 
 Remove old instance
 ==
