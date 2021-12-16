@@ -27,7 +27,7 @@ Once you secure app backup - in case of migration failure - you can proceed expo
 - database contents
 - site media 
   
-**Be advised: Almost all the commands below require you to have `sudo` access!**
+**Be advised: Almost all the commands below require you to have `sudo` access!**  
 To get them, first you have to go to your app location (`cd /var/www/mastodon/live/` on YunoHost). If you use Glitch, replace `mastodon` with `glitchsoc`.
   
 Once you are there, copy the `.env.production` file somewhere safe - it contains lots of static configuration options, as well as your LDAP config.
