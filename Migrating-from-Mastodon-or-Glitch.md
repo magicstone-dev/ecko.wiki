@@ -74,7 +74,8 @@ Import backed up files (preferably `rsync -a <backed_up_system_folder> ./public`
 Create new, empty DB
 `createdb -U ecko -T template0 ecko_production`
 Import your db backup
-`pg_restore -Fc -U ecko -n public --role=ecko -d ecko_production <your_db_backup_file.psql>`
+`pg_restore -Fc -U ecko -n public --role=ecko -d ecko_production <your_db_backup_file.psql>`  
+
 Finalize migration
 ==
 Prepare static assets 
