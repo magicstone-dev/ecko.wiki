@@ -44,9 +44,16 @@ Last thing to do is to make a full backup of your postgresql database. You can d
 ```shell
 pg_dump mastodon_production -U postgres -f <your_backup_location/filename.psql>
 ```
-Now that we have a complete backup, we're ready to
+Now that we have a complete backup, we're ready to  
+
 Remove old instance
 ==
+This is really simple in Yunohost, just issue command 
+```shell
+sudo yunohost app remove -p mastodon
+```
+Of course if you use glitchsoc, adjust it accordingly.
+
 Install Ecko
 ==
 Clean defaults
