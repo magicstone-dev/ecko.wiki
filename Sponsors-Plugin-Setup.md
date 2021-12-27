@@ -22,7 +22,7 @@ These will show up as tiles that are shown on the Donate page.
 
 Example:
 
-`tootctl donations create_package "Diamond" 1000 "Sponsor a community member to attend a conference."
+`tootctl donations create_package "Diamond" 1000 "Sponsor a community member to attend a conference."`
 
 **Remove package**
 
