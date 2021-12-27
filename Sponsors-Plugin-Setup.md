@@ -27,3 +27,5 @@ Example:
 **Remove package**
 
 `tootctl donations remove_package <title>`
+
+<title> here is case-sensitive.
