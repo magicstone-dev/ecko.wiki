@@ -18,7 +18,11 @@ These will show up as tiles that are shown on the Donate page.
 
 **Add new package**
 
-`tootctl donations create_package <title>`
+`tootctl donations create_package <title> <amount> <description>`
+
+Example:
+
+`tootctl donations create_package "Diamond" 1000 "Sponsor a community member to attend a conference."
 
 **Remove package**
 
