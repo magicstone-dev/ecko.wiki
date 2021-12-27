@@ -1,0 +1,1 @@
+See: https://github.com/magicstone-dev/magicstone.dev/wiki/How-to-update-YunoHost-package
