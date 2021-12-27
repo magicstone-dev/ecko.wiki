@@ -1,5 +1,3 @@
-# Sponsors Plugin Setup
-
 Ecko includes a plugin that lets people buy a Sponsor badge that appears next to their name on toots and on their profile as well.
 
 Currently supports the following payment providers:
