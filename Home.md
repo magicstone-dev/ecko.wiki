@@ -8,3 +8,5 @@ Please **edit boldly** and let us know in our [matrix channel](https://matrix.to
 
 🤠 Lead your existing Mastodon community to the frontier and [migrate to Ecko](./Migrating-from-Mastodon-or-Glitch)
 
+🔖 Bookmark our [Runbooks page](https://github.com/magicstone-dev/magicstone.dev/wiki/Runbooks) to manage upgrades, maintenance and rollbacks.
+
