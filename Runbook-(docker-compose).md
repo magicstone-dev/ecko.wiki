@@ -1,6 +1,6 @@
 This runbook is for [Ecko installations via docker-compose](https://github.com/magicstone-dev/ecko/blob/main/docs/INSTALL_DOCKER_COMPOSE.md).
 
-If you run an Ecko instance, bookmark this page. It is meant as one place to quickly find information needed to rollback or mitigate an issue. It also helps ensure upgrades and migrations are done in a consistent manner. 
+If you run an Ecko instance via docker-compose, bookmark this page. It is meant as one place to quickly find information to rollback or mitigate an issue. It also helps ensure upgrades and migrations are done in a consistent manner. 
 
 **Update docker image(s)**
 ```
