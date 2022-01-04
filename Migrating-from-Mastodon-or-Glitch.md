@@ -15,14 +15,21 @@ Preparation
 Before the migration make sure that you have backed up all the necessary components of your instance. In case of YunoHost powered servers, backup requires only one command:
 
 ```bash
-sudo yunohost backup --apps mastodon
+sudo yunohost backup create --apps mastodon
 ```
 Or for Glitch-soc
 ```bash
-sudo yunohost backup --apps glitchsoc
+sudo yunohost backup create --apps glitchsoc
 ```
-  
-Once you secure app backup - in case of migration failure - you can proceed exporting data from your old node. For migration to work fully, you need three essential items:
+
+You can see where the backup was made with:
+
+    sudo yunohost backup list
+    sudo yunohost backup info {archive-name}
+
+Once you secure the backup of your app, you can proceed exporting data from your old node if migration fails for any reason.
+
+For migration to work fully, you need three essential items:
 - application environment config
 - database contents
 - site media 
@@ -79,8 +86,12 @@ Remove the default ecko database
 
 Import data
 ==
-Import backed up files (preferably `rsync -a <backed_up_system_folder> ./public`
-**Important! Remember to set new file owner afterwards, or Ecko won't work**
+Import backed up files
+
+    cd /var/www/ecko/live
+    rsync -a <backed_up_system_folder> ./public
+
+Update file ownership
 
     sudo chown -R ecko:www-data ./public
 
