@@ -62,41 +62,61 @@ Of course if you use glitchsoc, adjust it accordingly.
 
 Install Ecko
 ==
+
 `sudo yunohost app install ecko`  
+
 Proceed with the installation as normal, answer the setup prompts.
 
 Clean defaults
 ==
 Stop your application
-`systemctl stop ecko-web ecko-sidekiq ecko-streaming`
+
+    systemctl stop ecko-web ecko-sidekiq ecko-streaming
+
 Remove the default ecko database  
-`dropdb ecko_production`
+
+    dropdb ecko_production
 
 Import data
 ==
 Import backed up files (preferably `rsync -a <backed_up_system_folder> ./public`
 **Important! Remember to set new file owner afterwards, or Ecko won't work**
-`sudo chown -R ecko:www-data ./public`
+
+    sudo chown -R ecko:www-data ./public
+
 Create new, empty DB
-`createdb -U ecko -T template0 ecko_production`
+
+    createdb -U ecko -T template0 ecko_production
+
 Import your db backup
-`pg_restore -Fc -U ecko -n public --role=ecko -d ecko_production <your_db_backup_file.psql>`  
+
+    pg_restore -Fc -U ecko -n public --role=ecko -d ecko_production <your_backup_location/filename.psql>
 
 Finalize migration
 ==
-Prepare static assets 
-`env RAILS_ENV=production ./bin/rake assets:precompile`
+Prepare static assets
+
+    env RAILS_ENV=production ./bin/rake assets:precompile
+
 Run database migrations
-`env RAILS_ENV=production ./bin/rake db:migrate`
+
+    env RAILS_ENV=production ./bin/rake db:migrate
+
 **You may encounter migrate errors in this step. If so, as explained by [Glitch-soc docs](https://glitch-soc.github.io/docs/) you need to identify faulty migration file(s), and edit them, removing everything between `def_change` and `end` lines.**
+
 Restart your services
-`systemctl start ecko-web ecko-streaming ecko-sidekiq`
+
+    systemctl start ecko-web ecko-streaming ecko-sidekiq
+
 Regenerate users' keys
-`env RAILS_ENV=production ./bin/tootctl accounts rotate --all`
+
+    env RAILS_ENV=production ./bin/tootctl accounts rotate --all
 
 Test
 ==
-Visit your instance and check out if everything works as it should :) If you encounter any problems, please let us know.
+Visit your instance and check out if everything works as it should :)
+
+If you encounter any problems, please [make an issue](https://github.com/magicstone-dev/ecko/issues) or [visit us in the chat](https://matrix.to/#/#magicstone:matrix.org)
 
 [masto]:https://docs.joinmastodon.org/admin/migrating/
 [glitch]:https://glitch-soc.github.io/docs/
