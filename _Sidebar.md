@@ -1,0 +1,1 @@
+This wiki contains documentation for **[ecko - community-driven social network software](https://github.com/magicstone-dev/ecko)**
