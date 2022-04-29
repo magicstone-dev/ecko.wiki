@@ -31,7 +31,7 @@ If after upgrading docker, you see that one or more services are restarting it's
 
 1. Find the previous image you were using with `docker image list`. You should see one that's very recent like in the last few minutes. You want the one before that.
 2. Replace three occurences of `dsterry/ecko:latest` with the IMAGE ID in docker-compose.yml and save the file.
-The image lines inside the web, sidekiq and streaming services should look like, with your IMAGE ID replaced:
+The image lines inside the web, sidekiq and streaming services should look like this:
 ```
      image: 2197b82e5e84
 ```
