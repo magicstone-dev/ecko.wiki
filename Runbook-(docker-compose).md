@@ -21,6 +21,12 @@ docker-compose run --rm web rails db:migrate
 
 `docker-compose run --rm web bin/tootctl …`
 
+**Check media usage**
+`docker-compose run --rm web bin/tootctl media usage`
+
+**Remove cached media**
+`docker-compose run --rm web bin/tootctl media remove --days=1`
+
 **Setup process with `docker-compose`**
 
 https://github.com/magicstone-dev/ecko/blob/main/docs/INSTALL_DOCKER_COMPOSE.md
