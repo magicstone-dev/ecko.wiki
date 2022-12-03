@@ -53,7 +53,13 @@ or
 
 `docker inspect --format='{{index .RepoDigests 0}}' <IMAGE ID>` 
 
-**Prune dangling images**
+**Clean up disk space used by Docker**
+```
+docker system prune -a
+```
+Note: The technique of pinning to a particular image mentioned above may be helpful for cleaning up disk space during an upgrade.
+
+**Prune dangling docker images**
 ```
 docker image prune -f
 ```
