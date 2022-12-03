@@ -29,6 +29,10 @@ docker-compose run --rm web rails db:migrate
 
 `docker-compose run --rm web bin/tootctl media remove --days=1`
 
+**Prune [some](https://github.com/magicstone-dev/ecko/issues/446#issuecomment-1336210870) remote account info**
+
+`docker-compose run --rm web bin/tootctl accounts prune`
+
 **Setup process with `docker-compose`**
 
 https://github.com/magicstone-dev/ecko/blob/main/docs/INSTALL_DOCKER_COMPOSE.md
