@@ -4,7 +4,7 @@ Setup for development using your repo: https://docs.joinmastodon.org/dev/setup/
 
 You can use Vagrant if you prefer.
 
-**Please create and run tests**
+**Testing**
 ```
 RAILS_ENV=test bundle exec rails db:setup
 RAILS_ENV=testing rspec
